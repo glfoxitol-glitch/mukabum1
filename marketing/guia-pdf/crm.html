@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>CRM + Site com IA: guia completo</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@600;700;800&family=Nunito+Sans:wght@400;600;700;800&display=swap">
+<style>
+@page{size:A4;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Nunito Sans',Arial,sans-serif;color:#1B2A3A;font-size:11.5pt;line-height:1.55;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.pg{width:210mm;height:297mm;position:relative;overflow:hidden;page-break-after:always;padding:22mm 20mm 24mm;background:#F7F8F4}
+.pg:last-child{page-break-after:auto}
+.escura{background:#0E2236;color:#EEF3EE}
+h1,h2,h3{font-family:'Rubik',Arial,sans-serif;line-height:1.12;color:#0E2236}
+.escura h1,.escura h2,.escura h3{color:#F4F6F1}
+h2{font-size:26pt;font-weight:800;margin-bottom:5mm}
+h3{font-size:13.5pt;font-weight:700;margin-bottom:1.5mm}
+.olho{font-size:9pt;font-weight:800;letter-spacing:2.5px;text-transform:uppercase;color:#17834D;margin-bottom:3mm}
+.escura .olho{color:#4FD18B}
+p+p{margin-top:3mm}
+.lead{font-size:13pt;color:#3E4C5B}
+.escura .lead{color:#BFD0DB}
+.grade2{display:grid;grid-template-columns:1fr 1fr;gap:5mm}
+.grade3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:4mm}
+.card{background:#fff;border:1px solid #DDE3DE;border-radius:4mm;padding:5mm}
+.escura .card{background:#163452;border-color:#23466A}
+.card p{font-size:10.5pt;color:#4A5568}
+.escura .card p{color:#BFD0DB}
+.verde,.escura .verde{background:#1FB46A!important;color:#07131F;border:none}
+.verde h3,.verde p{color:#07131F!important}
+.rodape{position:absolute;left:20mm;right:20mm;bottom:10mm;display:flex;justify-content:space-between;font-size:8.5pt;color:#7A8796}
+.escura .rodape{color:#8FA3B5}
+.ic{width:9mm;height:9mm;margin-bottom:2mm}
+ul.lista{list-style:none;margin-top:2mm}
+ul.lista li{padding-left:6mm;position:relative;margin-bottom:1.6mm;font-size:10.5pt}
+ul.lista li:before{content:"";position:absolute;left:0;top:2.2mm;width:2.6mm;height:2.6mm;border-radius:50%;background:#1FB46A}
+table{width:100%;border-collapse:collapse;font-size:10pt}
+th{text-align:left;font-family:'Rubik';font-weight:700;color:#0E2236;border-bottom:2px solid #0E2236;padding:2.5mm 2mm}
+td{padding:2.5mm 2mm;border-bottom:1px solid #DDE3DE;vertical-align:top}
+.ok{color:#17834D;font-weight:800;white-space:nowrap}
+.breve{color:#B4561A;font-weight:800;white-space:nowrap}
+.tag{display:inline-block;font-size:8pt;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:#B4561A;border:1.5px solid #B4561A;border-radius:99px;padding:.6mm 2.5mm;margin-left:2mm;vertical-align:middle}
+.passo{display:flex;gap:5mm;align-items:flex-start;margin-bottom:5mm}
+.num{flex:none;width:10mm;height:10mm;border-radius:50%;background:#1FB46A;color:#07131F;font-family:Rubik;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:12pt}
+.fluxo{display:flex;align-items:stretch;gap:2.5mm;margin:6mm 0}
+.fluxo .card{flex:1;text-align:center;padding:4mm 3mm}
+.seta{align-self:center;color:#1FB46A;font-weight:800;font-size:16pt}
+.faq h3{font-size:12pt;margin-top:4mm}
+.faq p{font-size:10.5pt;color:#4A5568}
+</style>
+</head>
+<body>
+
+<!-- 1 CAPA -->
+<section class="pg escura" style="display:flex;flex-direction:column;justify-content:center;background:radial-gradient(140mm 120mm at 85% 15%,#1F6E4C 0%,#0E2236 60%)">
+  <p class="olho">Guia completo do produto</p>
+  <h1 style="font-size:44pt;font-weight:800;margin:4mm 0 8mm">CRM + Site<br>com Inteligência<br>Artificial</h1>
+  <p class="lead" style="font-size:16pt;max-width:150mm">Seu WhatsApp atendendo, vendendo e agendando 24 horas por dia, com tudo organizado num lugar só.</p>
+  <div style="display:flex;gap:4mm;margin-top:14mm;flex-wrap:wrap">
+    <span class="card" style="padding:2.5mm 5mm;font-weight:800">WhatsApp</span>
+    <span class="card" style="padding:2.5mm 5mm;font-weight:800">Instagram</span>
+    <span class="card" style="padding:2.5mm 5mm;font-weight:800">Facebook</span>
+    <span class="card" style="padding:2.5mm 5mm;font-weight:800">Site próprio</span>
+    <span class="card" style="padding:2.5mm 5mm;font-weight:800">Agenda</span>
+    <span class="card" style="padding:2.5mm 5mm;font-weight:800">Funil de vendas</span>
+  </div>
+  <div class="rodape"><span>CRM + Site com IA</span><span>[Sua marca] · [Seu WhatsApp]</span></div>
+</section>
+
+<!-- 2 O PROBLEMA E O QUE É CRM -->
+<section class="pg">
+  <p class="olho">O problema</p>
+  <h2>Cliente que espera resposta compra no concorrente</h2>
+  <p class="lead">Mensagens chegam à noite, no fim de semana e no meio da correria. Quem não responde rápido perde a venda, e quem perguntou o preço e sumiu nunca mais recebe um retorno.</p>
+  <div class="grade3" style="margin:7mm 0 11mm">
+    <div class="card"><h3>Mensagens sem resposta</h3><p>O WhatsApp fica parado fora do horário e nas horas de movimento.</p></div>
+    <div class="card"><h3>Clientes esquecidos</h3><p>Orçamentos enviados que ninguém acompanha depois.</p></div>
+    <div class="card"><h3>Agenda bagunçada</h3><p>Horários marcados em duplicidade e pedidos anotados no papel.</p></div>
+  </div>
+  <p class="olho">O que é um CRM?</p>
+  <h2>A memória organizada de todos os seus clientes</h2>
+  <p>CRM quer dizer <b>Gestão do Relacionamento com o Cliente</b>. Na prática, é o lugar onde fica tudo sobre cada cliente: quem é, o que perguntou, o que comprou e qual é o próximo passo. É como um caderno de clientes que se organiza sozinho e lembra você de cada um.</p>
+  <div class="grade2" style="margin-top:7mm">
+    <div class="card"><h3 style="color:#B4561A">Sem CRM</h3><p>Conversas perdidas no celular, anotações no caderno, ninguém sabe em que pé está cada cliente e as vendas dependem da memória do dono.</p></div>
+    <div class="card verde"><h3>Com CRM</h3><p>Cada cliente com o seu histórico, a etapa em que está e o próximo contato marcado, num lugar só, para toda a equipe.</p></div>
+  </div>
+  <div class="rodape"><span>CRM + Site com IA</span><span>2</span></div>
+</section>
+
+<!-- 3 POR QUE PRECISA + COMO FUNCIONA -->
+<section class="pg">
+  <p class="olho">Por que você precisa de um CRM</p>
+  <h2>Quem organiza os clientes vende mais</h2>
+  <div class="grade2">
+    <div class="card"><h3>Nenhum cliente esquecido</h3><p>Quem pediu orçamento e sumiu recebe um retorno no tempo certo.</p></div>
+    <div class="card"><h3>Você vê onde está o dinheiro</h3><p>Quantos clientes estão negociando, quantos compraram e quanto vai entrar no mês.</p></div>
+    <div class="card"><h3>Atendimento mais rápido</h3><p>O histórico aparece na tela: ninguém pergunta tudo de novo ao cliente.</p></div>
+    <div class="card"><h3>O negócio não depende só de você</h3><p>Qualquer pessoa da equipe continua o atendimento de onde parou.</p></div>
+  </div>
+  <p class="olho" style="margin-top:12mm">Como funciona</p>
+  <h2>Do primeiro “oi” à venda fechada</h2>
+  <div class="fluxo">
+    <div class="card"><h3>1. Cliente chama</h3><p>WhatsApp, Instagram, Facebook ou site</p></div><span class="seta">›</span>
+    <div class="card"><h3>2. A IA atende</h3><p>Responde, mostra produtos e tira dúvidas</p></div><span class="seta">›</span>
+    <div class="card"><h3>3. Fecha e agenda</h3><p>Horário, entrega ou proposta</p></div><span class="seta">›</span>
+    <div class="card verde"><h3>4. Você é avisado</h3><p>Notificação no celular</p></div>
+  </div>
+  <p>O sistema roda <b>na nuvem, 24 horas por dia</b>. Você não precisa deixar o computador ligado: acessa pelo navegador do computador ou do celular, de onde estiver. Quando o caso pede uma pessoa, a IA passa a conversa para a sua equipe.</p>
+  <div class="rodape"><span>CRM + Site com IA</span><span>3</span></div>
+</section>
+
+<!-- 4 IA + ATENDIMENTO -->
+<section class="pg">
+  <p class="olho">Inteligência artificial</p>
+  <h2>Uma IA que conhece o seu negócio</h2>
+  <p class="lead">A IA não é um robô de respostas prontas: ela aprende com as informações da sua empresa e trabalha junto com a equipe.</p>
+  <ul class="lista" style="margin:5mm 0 9mm">
+    <li><b>Aprende com o seu negócio:</b> documentos, perguntas frequentes, catálogo de produtos com preço e estoque.</li>
+    <li><b>Responde em segundos,</b> de dia e de madrugada, mostrando produtos e enviando fotos.</li>
+    <li><b>Manda cada cliente para o agente certo:</b> vendas, agenda, entrega ou suporte.</li>
+    <li><b>Percebe o cliente irritado</b> e chama uma pessoa da equipe.</li>
+    <li><b>Melhora com o tempo:</b> mostra onde erra e sugere melhorias, que só valem depois que você aprova.</li>
+    <li><b>Teto de gasto com IA</b> por empresa, para nunca ter surpresa na conta.</li>
+    <li><b>Você escolhe a IA:</b> funciona com Claude, OpenAI, DeepSeek e outras.</li>
+  </ul>
+  <p class="olho">Atendimento</p>
+  <h2>Todas as conversas numa caixa de entrada só</h2>
+  <div class="grade2">
+    <div class="card"><h3>WhatsApp, Instagram e Facebook</h3><p>Vários números, pela API oficial da Meta (recomendado) ou por QR code.</p></div>
+    <div class="card"><h3>Você e a IA lado a lado</h3><p>Um clique e uma pessoa assume a conversa, com o histórico completo.</p></div>
+    <div class="card"><h3>Respostas rápidas</h3><p>Mensagens prontas para a equipe responder em segundos.</p></div>
+    <div class="card"><h3>Proteção do número</h3><p>Ritmo e horário de envio controlados; o pedido de “parar” do cliente é respeitado.</p></div>
+  </div>
+  <div class="rodape"><span>CRM + Site com IA</span><span>4</span></div>
+</section>
+
+<!-- 5 VENDAS, FOLLOW-UP, AGENDA -->
+<section class="pg">
+  <p class="olho">Vendas</p>
+  <h2 style="font-size:22pt;margin-bottom:3.5mm">Do primeiro contato à venda, tudo à vista</h2>
+  <div class="grade3">
+    <div class="card"><h3>Funil de vendas</h3><p>Cada cliente numa etapa, com os nomes do seu negócio.</p></div>
+    <div class="card"><h3>Catálogo</h3><p>Preço, estoque e fotos, com importação por planilha.</p></div>
+    <div class="card"><h3>Propostas em PDF</h3><p>Orçamentos com a sua marca, a partir de modelos.</p></div>
+    <div class="card"><h3>Campanhas</h3><p>Mensagens para listas de clientes, em ritmo seguro.</p></div>
+    <div class="card"><h3>Metas de vendas</h3><p>Acompanhe se o mês vai bater a meta.</p></div>
+    <div class="card"><h3>Loja virtual</h3><p>Integração com a Nuvemshop: pedidos e clientes no CRM.</p></div>
+  </div>
+  <p class="olho" style="margin-top:6mm">Nenhum cliente esquecido</p>
+  <h2 style="font-size:22pt;margin-bottom:3.5mm">Nada morre no silêncio</h2>
+  <div class="grade3">
+    <div class="card"><h3>Follow-up automático</h3><p>A IA retoma a conversa que esfriou, no tempo certo para cada etapa.</p></div>
+    <div class="card"><h3>Radar</h3><p>Mostra quem está esperando resposta e corre risco de ser perdido.</p></div>
+    <div class="card"><h3>Central de avisos</h3><p>O que precisa de decisão sua chega por ordem de urgência.</p></div>
+  </div>
+  <p class="olho" style="margin-top:6mm">Agenda inteligente</p>
+  <h2 style="font-size:22pt;margin-bottom:3.5mm">Nunca mais dois clientes no mesmo horário</h2>
+  <ul class="lista">
+    <li>A IA só oferece horários livres; se dois clientes tentam o mesmo horário ao mesmo tempo, só um consegue e o outro recebe as próximas opções.</li>
+    <li>Limite de atendimentos por horário (por exemplo, pelo número de entregadores ou profissionais).</li>
+    <li>Lembrete automático e sincronização com o Google Agenda. Serve para corte, consulta, aula, visita ou entrega.</li>
+  </ul>
+  <div class="rodape"><span>CRM + Site com IA</span><span>5</span></div>
+</section>
+
+<!-- 6 SITE SINCRONIZADO -->
+<section class="pg escura">
+  <p class="olho">Site incluso</p>
+  <h2>Um site com a sua marca, ligado ao atendimento</h2>
+  <p class="lead">O site não é uma ilha: ele conversa com o CRM. Quem começa no site continua no WhatsApp sem repetir nada, e tudo fica no histórico do cliente.</p>
+  <div class="grade3" style="margin:7mm 0">
+    <div class="card"><h3>Vitrine de produtos</h3><p>Categorias, busca e aviso de esgotado. Feito para o celular.</p></div>
+    <div class="card"><h3>Chat no site</h3><p>Responde as dúvidas frequentes e leva o cliente ao WhatsApp, já dentro do CRM.</p></div>
+    <div class="card"><h3>Botão comprar</h3><p>Cada produto abre a conversa de compra com ele já escrito.</p></div>
+  </div>
+  <div class="fluxo">
+    <div class="card"><h3>Seu site</h3><p>Vitrine e chat</p></div><span class="seta">›</span>
+    <div class="card verde"><h3>CRM com IA</h3><p>Mesmo catálogo, agenda e histórico</p></div><span class="seta">‹</span>
+    <div class="card"><h3>WhatsApp</h3><p>A conversa continua</p></div>
+  </div>
+  <h3 style="margin-top:6mm">Em implantação <span class="tag">em breve</span></h3>
+  <ul class="lista" style="color:#BFD0DB">
+    <li>Catálogo do CRM aparecendo sozinho no site (cadastre uma vez, aparece nos dois).</li>
+    <li>A IA respondendo dentro do próprio site, sem sair da página.</li>
+    <li>Formulário de WhatsApp com autorização de contato, e a IA chamando no WhatsApp quem desistiu no site.</li>
+  </ul>
+  <div class="rodape"><span>CRM + Site com IA</span><span>6</span></div>
+</section>
+
+<!-- 7 EQUIPE, AUTOMAÇÕES, SEGURANÇA -->
+<section class="pg">
+  <p class="olho">Equipe e resultados</p>
+  <h2>Sua equipe organizada e os números na mão</h2>
+  <div class="grade2">
+    <div class="card"><h3>Distribuição automática</h3><p>Fila com rodízio entre atendentes e transferência registrada.</p></div>
+    <div class="card"><h3>Permissões por papel</h3><p>Cada pessoa vê só o que precisa.</p></div>
+    <div class="card"><h3>Desempenho</h3><p>Funil, conversão e resultado por atendente.</p></div>
+    <div class="card"><h3>Avisos no celular</h3><p>Venda ganha, cliente novo e mensagem, pelo app instalado pelo navegador.</p></div>
+  </div>
+  <p class="olho" style="margin-top:8mm">Automações e integrações</p>
+  <h2>O sistema trabalha sozinho</h2>
+  <div class="grade3">
+    <div class="card"><h3>Regras automáticas</h3><p>QUANDO o cliente entra numa etapa, ENTÃO avisa a equipe, marca uma etiqueta ou manda mensagem.</p></div>
+    <div class="card"><h3>Captação de leads</h3><p>Formulários e páginas de anúncio jogam o contato direto no funil.</p></div>
+    <div class="card"><h3>Anúncios da Meta</h3><p>Vendas enviadas de volta ao Meta Ads para anunciar melhor.</p></div>
+  </div>
+  <p class="olho" style="margin-top:8mm">Segurança e LGPD</p>
+  <h2>Os dados dos seus clientes protegidos</h2>
+  <ul class="lista">
+    <li><b>Cada empresa isolada:</b> os dados de uma nunca aparecem para outra.</li>
+    <li><b>LGPD de fábrica:</b> consentimento registrado, exportação e anonimização de dados.</li>
+    <li><b>Acesso protegido:</b> verificação em duas etapas e histórico de quem fez o quê.</li>
+    <li><b>WhatsApp oficial:</b> conexão pela API oficial da Meta, o caminho seguro e aprovado.</li>
+  </ul>
+  <div class="rodape"><span>CRM + Site com IA</span><span>7</span></div>
+</section>
+
+<!-- 8 PARA QUEM -->
+<section class="pg">
+  <p class="olho">Para quem é</p>
+  <h2>Feito para qualquer negócio que vende pelo WhatsApp</h2>
+  <p class="lead" style="margin-bottom:6mm">O sistema já vem com modelos de atendimento prontos. As categorias e os produtos são os de cada cliente, então serve para qualquer ramo.</p>
+  <table>
+    <tr><th style="width:30%">Negócio</th><th>Como o CRM ajuda</th></tr>
+    <tr><td><b>Lojas de celular e eletrônicos</b></td><td>A IA responde preço e estoque, manda fotos, monta o pedido e agenda a entrega.</td></tr>
+    <tr><td><b>Barbearias e salões</b></td><td>Agendamento sozinho sem horário duplicado, lembrete e remarcação pelo WhatsApp.</td></tr>
+    <tr><td><b>Restaurantes, lanchonetes e delivery</b></td><td>Cardápio, pedido, acompanhamento da entrega e suporte quando algo chega errado.</td></tr>
+    <tr><td><b>Lojas de roupas, brinquedos e presentes</b></td><td>Vitrine no site, catálogo por categoria e retomada de quem só estava olhando.</td></tr>
+    <tr><td><b>Clínicas, estética e consultórios</b></td><td>Agenda por profissional, lembretes e funil com o vocabulário da clínica (paciente, consulta).</td></tr>
+    <tr><td><b>Prestadores de serviço</b></td><td>Orçamentos em PDF, follow-up automático e agenda de visitas.</td></tr>
+    <tr><td><b>Imobiliárias e infoprodutos</b></td><td>Qualificação de interessados pela IA e funil de negociação.</td></tr>
+  </table>
+  <div class="rodape"><span>CRM + Site com IA</span><span>8</span></div>
+</section>
+
+<!-- 9 COMO COMEÇAR + PLANOS -->
+<section class="pg">
+  <p class="olho">Como começar</p>
+  <h2>Do contrato ao atendimento no ar</h2>
+  <div class="passo"><span class="num">1</span><div><h3>Conversa inicial</h3><p>Entendemos o seu negócio: o que vende, como atende e como agenda.</p></div></div>
+  <div class="passo"><span class="num">2</span><div><h3>Configuração</h3><p>Montamos o funil, a agenda, os agentes de IA e as perguntas frequentes com a sua cara.</p></div></div>
+  <div class="passo"><span class="num">3</span><div><h3>Conexão dos canais</h3><p>Ligamos o seu WhatsApp (de preferência pela API oficial da Meta), Instagram e Facebook.</p></div></div>
+  <div class="passo"><span class="num">4</span><div><h3>Catálogo e site</h3><p>Cadastro dos produtos ou serviços e, no plano completo, o site com a sua marca.</p></div></div>
+  <div class="passo"><span class="num">5</span><div><h3>Teste e lançamento</h3><p>Testamos a IA com perguntas reais, ajustamos e colocamos no ar.</p></div></div>
+  <p class="olho" style="margin-top:8mm">Planos</p>
+  <div class="grade2">
+    <div class="card"><h3>CRM com IA</h3><p style="font-family:Rubik;font-size:16pt;font-weight:800;color:#17834D;margin:1mm 0 2mm">[R$ __/mês]</p>
+      <ul class="lista"><li>IA atendendo 24h no WhatsApp, Instagram e Facebook</li><li>Funil, agenda, propostas e campanhas</li><li>Follow-up automático e avisos no celular</li><li>Equipe com acesso ao painel</li></ul></div>
+    <div class="card verde"><h3>CRM + Site</h3><p style="font-family:Rubik;font-size:16pt;font-weight:800;margin:1mm 0 2mm">[R$ __/mês]</p>
+      <ul class="lista"><li>Tudo do plano CRM com IA</li><li>Site com a sua marca</li><li>Vitrine e chat ligados ao CRM</li><li>Configuração feita por nós</li></ul></div>
+  </div>
+  <div class="rodape"><span>CRM + Site com IA</span><span>9</span></div>
+</section>
+
+<!-- 10 O QUE JÁ FUNCIONA + FAQ -->
+<section class="pg">
+  <p class="olho">Transparência</p>
+  <h2>O que já funciona e o que está chegando</h2>
+  <table style="margin-bottom:7mm">
+    <tr><th>Recurso</th><th style="width:28%">Situação</th></tr>
+    <tr><td>IA no WhatsApp, Instagram e Facebook; caixa de entrada única</td><td class="ok">Disponível</td></tr>
+    <tr><td>Funil, catálogo, propostas, campanhas, metas, Nuvemshop</td><td class="ok">Disponível</td></tr>
+    <tr><td>Agenda sem conflito, lembretes, Google Agenda</td><td class="ok">Disponível</td></tr>
+    <tr><td>Follow-up automático, Radar, central de avisos</td><td class="ok">Disponível</td></tr>
+    <tr><td>Equipe, permissões, desempenho, avisos no celular</td><td class="ok">Disponível</td></tr>
+    <tr><td>Site com vitrine, chat e botão comprar</td><td class="ok">Disponível</td></tr>
+    <tr><td>Catálogo sincronizado com o site e IA dentro do site</td><td class="breve">Em implantação</td></tr>
+    <tr><td>IA criando o pedido sozinha e resumo diário de vendas</td><td class="breve">Em implantação</td></tr>
+  </table>
+  <div class="faq">
+    <h2 style="font-size:20pt">Perguntas frequentes</h2>
+    <h3>Preciso deixar o computador ligado?</h3><p>Não. O sistema roda na nuvem, 24 horas. Você acessa pelo navegador do computador ou do celular.</p>
+    <h3>A IA pode errar?</h3><p>Pode, como qualquer atendente. Por isso ela usa as informações que você cadastrou, passa a conversa para uma pessoa quando precisa, e você acompanha tudo pelo painel.</p>
+    <h3>Meu número de WhatsApp corre risco?</h3><p>Recomendamos a API oficial da Meta, o caminho aprovado. O sistema também controla o ritmo de envio e respeita quem pede para parar.</p>
+    <h3>Os dados dos meus clientes ficam seguros?</h3><p>Sim. Cada empresa fica isolada, com consentimento registrado e recursos de LGPD de fábrica.</p>
+  </div>
+  <div class="rodape"><span>CRM + Site com IA</span><span>10</span></div>
+</section>
+
+<!-- 11 CONTATO -->
+<section class="pg escura" style="display:flex;flex-direction:column;justify-content:center;text-align:center;background:radial-gradient(150mm 130mm at 50% 45%,#1FB46A 0%,#0F7A47 45%,#0E2236 100%)">
+  <h1 style="font-size:40pt;font-weight:800">Pare de perder vendas<br>no WhatsApp.</h1>
+  <p class="lead" style="font-size:15pt;margin:8mm auto 12mm;color:#EEF3EE;max-width:140mm">Veja a IA atendendo os clientes do seu negócio. Fale com a gente e faça um teste.</p>
+  <p style="display:inline-block;align-self:center;background:#0E2236;color:#F4F6F1;font-weight:800;font-size:15pt;padding:5mm 12mm;border-radius:99px">[Seu WhatsApp]</p>
+  <p style="margin-top:6mm;color:#EEF3EE">[Seu site ou Instagram]</p>
+</section>
+
+</body>
+</html>
